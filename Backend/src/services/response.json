@@ -1,0 +1,29 @@
+{
+  "candidateName": "John Doe",
+  "roleTitle": "Full Stack Developer",
+  "matchScore": 92,
+  "matchAnalysis": "The candidate is an exceptionally strong match for this role. He possesses the core MERN stack skills (React, Node, Express, MongoDB) explicitly requested. Furthermore, he satisfies both 'Preferred' requirements: AI integration (via his Resume Analyzer project) and Docker knowledge. His internship experience and hackathon success demonstrate practical application of his academic knowledge. The only minor drawback is his status as a current student, though his technical depth compensates for this.",
+  "technicalQuestions": [
+    "Explain the concept of Virtual DOM in React and how it improves performance. Follow up: How does React 18's concurrent rendering change this?",
+    "Describe the Node.js Event Loop. How does it handle non-blocking I/O operations despite being single-threaded?",
+    "In your Resume Analyzer project, how did you handle the asynchronous nature of the OpenAI API? What measures would you take to ensure the backend remains responsive during high latency?",
+    "What is the difference between a shallow copy and a deep copy in JavaScript, and why is this distinction critical when managing state in a React application?"   
+  ],
+  "behavioralQuestions": [
+    "During your internship at ABC Tech, describe a situation where you had to collaborate with a cross-functional team. How did you ensure your REST API designs met the frontend team's requirements?",
+    "Tell me about a specific time during a hackathon when your team faced a major technical roadblock. What was your approach to resolving it under a tight deadline?",
+    "As a student balancing academics and development, how do you prioritize tasks when you have multiple project deadlines simultaneously?"
+  ],
+  "skillsGaps": [
+    "Advanced State Management: While proficient in React, there is no explicit mention of libraries like Redux, Toolkit, or Zustand for complex global state.",      
+    "Automated Testing: The resume lacks mention of testing frameworks such as Jest, Mocha, or Cypress, which are critical for enterprise-level MERN applications.",  
+    "Cloud Infrastructure: While Docker is mentioned, experience with deployment platforms like AWS, GCP, or Azure is not explicitly stated."
+  ],
+  "preparationPlan": [
+    "Day 1: Advanced JavaScript & React. Review closures, prototypes, and asynchronous patterns. Practice React hooks (useMemo, useCallback) and context API for state management.",
+    "Day 2: Backend Architecture & Databases. Deep dive into Express middleware, JWT authentication, and MongoDB indexing strategies. Practice designing a schema for a complex relational-like structure in NoSQL.",
+    "Day 3: DevOps & Tools. Solidify Docker concepts (multistage builds, compose). Review Git flow (rebasing, merging, conflict resolution). Practice containerizing your E-commerce project.",
+    "Day 4: Data Structures & Algorithms. Focus on 5-10 Medium/Hard LeetCode problems specifically involving Arrays, Strings, and Dynamic Programming to maintain problem-solving speed.",
+    "Day 5: Behavioral & Project Walkthrough. Conduct a mock interview focusing on the STAR method for behavioral answers. Review the architectural decisions made in the Resume Analyzer project for deep-dive questions."
+  ]
+}
